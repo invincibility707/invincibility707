@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 436 196" width="436" height="196" role="img" aria-label="PmxStudio Project Card">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111422"/>
+      <stop offset="100%" stop-color="#1B1628"/>
+    </linearGradient>
+    <linearGradient id="stroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E8435E" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#F6C86E" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E8435E"/>
+      <stop offset="100%" stop-color="#D97736"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
+      @keyframes floatCube {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-2.5px); }
+      }
+      .icon-float { animation: floatCube 3.2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect x="3" y="3" width="430" height="190" rx="14" fill="url(#bg)" stroke="url(#stroke)" stroke-width="1.4"/>
+  <!-- Top accent bar -->
+  <rect x="18" y="3" width="120" height="3" rx="1.5" fill="#E8435E"/>
+
+  <!-- Icon Box -->
+  <g transform="translate(20, 20)">
+    <rect x="0" y="0" width="42" height="42" rx="11" fill="#241625" stroke="#E8435E" stroke-opacity="0.5"/>
+    <!-- 3D Wireframe Cube Icon -->
+    <g transform="translate(9, 8)">
+      <g class="icon-float" stroke="#F6C86E" stroke-width="1.6" fill="none" stroke-linejoin="round">
+        <polygon points="12,1 23,7 12,13 1,7" fill="#E8435E" fill-opacity="0.25"/>
+        <polygon points="1,7 12,13 12,25 1,19"/>
+        <polygon points="23,7 12,13 12,25 23,19" stroke="#4FD1C5"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Title & Rarity Pill -->
+  <text x="74" y="39" class="sans" font-size="17" font-weight="700" fill="#F8FAFC">PmxStudio</text>
+  <text x="74" y="57" class="sans" font-size="12" fill="#F6C86E">现代高性能 MMD PMX 查看与编辑器</text>
+
+  <g transform="translate(304, 21)">
+    <rect x="0" y="0" width="112" height="22" rx="11" fill="url(#badge)"/>
+    <text x="56" y="14.8" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#FFF8F5">SSR · 3D ENGINE</text>
+  </g>
+
+  <!-- Divider -->
+  <line x1="20" y1="74" x2="416" y2="74" stroke="#FFFFFF" stroke-opacity="0.08"/>
+
+  <!-- Highlights -->
+  <text x="22" y="98" class="sans" font-size="12.5" fill="#D4DCEF">
+    <tspan fill="#E8435E">▸</tspan> .NET 10 + WPF 暗色流体 UI + Direct3D 11 渲染
+  </text>
+  <text x="22" y="120" class="sans" font-size="12.5" fill="#D4DCEF">
+    <tspan fill="#4FD1C5">▸</tspan> SDEF GPU 蒙皮 · SIMD XPBD 物理与一键体检修复
+  </text>
+  <text x="22" y="142" class="sans" font-size="12.5" fill="#9AA5BF">
+    <tspan fill="#F6C86E">▸</tspan> 100% 无损读写 PMX 2.0/2.1 · 支持 VMD 动作预览
+  </text>
+
+  <!-- Tech Tags -->
+  <g transform="translate(20, 158)">
+    <rect x="0" y="0" width="42" height="21" rx="6" fill="#23192B" stroke="#E8435E" stroke-opacity="0.45"/>
+    <text x="21" y="14" text-anchor="middle" class="mono" font-size="10.5" fill="#FF9AA8">C#</text>
+
+    <rect x="50" y="0" width="66" height="21" rx="6" fill="#182232" stroke="#4FD1C5" stroke-opacity="0.4"/>
+    <text x="83" y="14" text-anchor="middle" class="mono" font-size="10.5" fill="#81E6D9">.NET 10</text>
+
+    <rect x="124" y="0" width="84" height="21" rx="6" fill="#25201D" stroke="#F6C86E" stroke-opacity="0.4"/>
+    <text x="166" y="14" text-anchor="middle" class="mono" font-size="10.5" fill="#FCE09B">Direct3D 11</text>
+
+    <rect x="216" y="0" width="52" height="21" rx="6" fill="#1D2234" stroke="#8C97B3" stroke-opacity="0.35"/>
+    <text x="242" y="14" text-anchor="middle" class="mono" font-size="10.5" fill="#CBD5E1">MMD</text>
+
+    <text x="396" y="14.5" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#F6C86E">VIEW REPO ↗</text>
+  </g>
+</svg>

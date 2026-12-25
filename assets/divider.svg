@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 30" width="900" height="30" role="presentation">
+  <defs>
+    <linearGradient id="lineL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E8435E" stop-opacity="0"/>
+      <stop offset="75%" stop-color="#E8435E" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#F6C86E" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="lineR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F6C86E" stop-opacity="1"/>
+      <stop offset="25%" stop-color="#4FD1C5" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#4FD1C5" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      @keyframes corePulse {
+        0%, 100% { opacity: 0.75; transform: scale(1); }
+        50% { opacity: 1; transform: scale(1.18); }
+      }
+      .core { transform-box: fill-box; transform-origin: center; animation: corePulse 2.8s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect x="40" y="14.2" width="380" height="1.6" fill="url(#lineL)"/>
+  <rect x="480" y="14.2" width="380" height="1.6" fill="url(#lineR)"/>
+  <!-- Flanking mini diamonds -->
+  <polygon points="432,15 436,11 440,15 436,19" fill="#E8435E" opacity="0.85"/>
+  <polygon points="460,15 464,11 468,15 464,19" fill="#4FD1C5" opacity="0.85"/>
+  <!-- Center sigil -->
+  <g class="core">
+    <polygon points="450,5 458,15 450,25 442,15" fill="none" stroke="#F6C86E" stroke-width="1.5"/>
+    <polygon points="450,10 454,15 450,20 446,15" fill="#F6C86E"/>
+  </g>
+</svg>

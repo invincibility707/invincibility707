@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 292" width="900" height="292" role="img" aria-label="YOKAS Character Status Card">
+  <defs>
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F131F"/>
+      <stop offset="50%" stop-color="#14192A"/>
+      <stop offset="100%" stop-color="#191628"/>
+    </linearGradient>
+    <linearGradient id="panelStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E8435E" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#F6C86E" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#4FD1C5" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="bar1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E8435E"/>
+      <stop offset="100%" stop-color="#F6C86E"/>
+    </linearGradient>
+    <linearGradient id="bar2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38B2AC"/>
+      <stop offset="100%" stop-color="#64F4E6"/>
+    </linearGradient>
+    <linearGradient id="bar3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E8435E"/>
+      <stop offset="100%" stop-color="#FF7EA5"/>
+    </linearGradient>
+    <linearGradient id="bar4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4FD1C5"/>
+      <stop offset="100%" stop-color="#F6C86E"/>
+    </linearGradient>
+    <linearGradient id="bar5" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E8435E"/>
+      <stop offset="50%" stop-color="#F6C86E"/>
+      <stop offset="100%" stop-color="#4FD1C5"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
+      @keyframes glowPulse {
+        0%, 100% { opacity: 0.86; }
+        50% { opacity: 1; }
+      }
+      .b1 { animation: glowPulse 3.2s ease-in-out infinite; }
+      .b2 { animation: glowPulse 3.6s ease-in-out 0.4s infinite; }
+      .b3 { animation: glowPulse 3.4s ease-in-out 0.8s infinite; }
+      .b4 { animation: glowPulse 3.8s ease-in-out 1.2s infinite; }
+      .b5 { animation: glowPulse 2.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="4" y="4" width="892" height="284" rx="16" fill="url(#panelBg)" stroke="url(#panelStroke)" stroke-width="1.4"/>
+
+  <!-- Subtle Header Strip -->
+  <rect x="20" y="18" width="860" height="32" rx="8" fill="#0B0F1A" stroke="#FFFFFF" stroke-opacity="0.06"/>
+  <text x="34" y="39" class="mono" font-size="12.5" font-weight="700" fill="#F6C86E" letter-spacing="1">✦ ADVENTURER STATUS // 角色能力档案</text>
+  <text x="720" y="39" class="mono" font-size="11.5" fill="#4FD1C5">RANK: SSR · CREATOR</text>
+
+  <!-- Vertical Divider -->
+  <line x1="444" y1="68" x2="444" y2="268" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- LEFT COLUMN: Profile Metadata -->
+  <g transform="translate(28, 72)">
+    <text x="0" y="14" class="mono" font-size="11" fill="#E8435E" font-weight="700" letter-spacing="1.2">PROFILE DATA</text>
+
+    <!-- Row 1 -->
+    <text x="0" y="44" class="sans" font-size="12.5" fill="#8C97B3">角色代号</text>
+    <text x="92" y="44" class="sans" font-size="13.5" font-weight="700" fill="#F4F6FB">YOKAS  <tspan class="mono" font-size="12" font-weight="400" fill="#4FD1C5">@invincibility707</tspan></text>
+
+    <!-- Row 2 -->
+    <text x="0" y="74" class="sans" font-size="12.5" fill="#8C97B3">核心职业</text>
+    <text x="92" y="74" class="sans" font-size="13" fill="#E2E8F0">3D 图形工具开发者 × AstrBot 插件作者</text>
+
+    <!-- Row 3 -->
+    <text x="0" y="104" class="sans" font-size="12.5" fill="#8C97B3">主修领域</text>
+    <text x="92" y="104" class="sans" font-size="13" fill="#E2E8F0">MMD / PMX 渲染编辑 · 异步群聊机器人</text>
+
+    <!-- Row 4 -->
+    <text x="0" y="134" class="sans" font-size="12.5" fill="#8C97B3">兴趣副本</text>
+    <text x="92" y="134" class="sans" font-size="13" fill="#E2E8F0">Galgame 巡礼 · 炉石整活 · 表情包工坊</text>
+
+    <!-- Quote Box -->
+    <rect x="0" y="154" width="394" height="44" rx="10" fill="#1A1524" stroke="#E8435E" stroke-opacity="0.4" stroke-width="1"/>
+    <rect x="0" y="154" width="4" height="44" rx="2" fill="#E8435E"/>
+    <text x="16" y="173" class="sans" font-size="12" fill="#F6C86E" font-weight="600">✦ 角色羁绊语录</text>
+    <text x="16" y="190" class="sans" font-size="12" fill="#D5DCED">“从底层 Direct3D 着色到群聊整活插件，用代码把热爱变成现实。”</text>
+  </g>
+
+  <!-- RIGHT COLUMN: Skill Parameter Bars -->
+  <g transform="translate(470, 72)">
+    <text x="0" y="14" class="mono" font-size="11" fill="#4FD1C5" font-weight="700" letter-spacing="1.2">SKILL PARAMETERS</text>
+
+    <!-- Skill 1 -->
+    <text x="0" y="42" class="sans" font-size="12.5" fill="#EEF2FF" font-weight="600">C# / .NET 10 / WPF / Direct3D 11</text>
+    <text x="398" y="42" text-anchor="end" class="mono" font-size="11.5" fill="#F6C86E">Lv.92</text>
+    <rect x="0" y="50" width="398" height="8" rx="4" fill="#0B0F1A"/>
+    <rect class="b1" x="0" y="50" width="366" height="8" rx="4" fill="url(#bar1)"/>
+
+    <!-- Skill 2 -->
+    <text x="0" y="80" class="sans" font-size="12.5" fill="#EEF2FF" font-weight="600">Python / Asyncio / AstrBot 插件生态</text>
+    <text x="398" y="80" text-anchor="end" class="mono" font-size="11.5" fill="#64F4E6">Lv.95</text>
+    <rect x="0" y="88" width="398" height="8" rx="4" fill="#0B0F1A"/>
+    <rect class="b2" x="0" y="88" width="378" height="8" rx="4" fill="url(#bar2)"/>
+
+    <!-- Skill 3 -->
+    <text x="0" y="118" class="sans" font-size="12.5" fill="#EEF2FF" font-weight="600">MMD PMX 建模解析 / SIMD 物理引擎</text>
+    <text x="398" y="118" text-anchor="end" class="mono" font-size="11.5" fill="#FF7EA5">Lv.88</text>
+    <rect x="0" y="126" width="398" height="8" rx="4" fill="#0B0F1A"/>
+    <rect class="b3" x="0" y="126" width="350" height="8" rx="4" fill="url(#bar3)"/>
+
+    <!-- Skill 4 -->
+    <text x="0" y="156" class="sans" font-size="12.5" fill="#EEF2FF" font-weight="600">Pillow 动态卡片渲染 / GIF &amp; WebUI</text>
+    <text x="398" y="156" text-anchor="end" class="mono" font-size="11.5" fill="#4FD1C5">Lv.86</text>
+    <rect x="0" y="164" width="398" height="8" rx="4" fill="#0B0F1A"/>
+    <rect class="b4" x="0" y="164" width="342" height="8" rx="4" fill="url(#bar4)"/>
+
+    <!-- Skill 5 -->
+    <text x="0" y="192" class="sans" font-size="12.5" fill="#EEF2FF" font-weight="600">二次元浓度 &amp; 群聊整活创造力</text>
+    <text x="398" y="192" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#F6C86E">MAX ∞</text>
+    <rect x="0" y="199" width="398" height="8" rx="4" fill="#0B0F1A"/>
+    <rect class="b5" x="0" y="199" width="398" height="8" rx="4" fill="url(#bar5)"/>
+  </g>
+</svg>

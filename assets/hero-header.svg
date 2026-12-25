@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" width="900" height="190" role="img" aria-label="YOKAS GitHub Profile Header">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E111B"/>
+      <stop offset="52%" stop-color="#151929"/>
+      <stop offset="100%" stop-color="#191627"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E8435E" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#F6C86E" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#4FD1C5" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="namePill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E8435E"/>
+      <stop offset="100%" stop-color="#C83254"/>
+    </linearGradient>
+    <linearGradient id="scanGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4FD1C5" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#4FD1C5" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#4FD1C5" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="crimsonOrb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E8435E" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#E8435E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tealOrb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4FD1C5" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#4FD1C5" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cardClip">
+      <rect x="4" y="14" width="892" height="170" rx="16"/>
+    </clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(0.85); }
+      }
+      @keyframes blinkCursor {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes floatPrompt {
+        0%, 100% { transform: translateY(0px); opacity: 0.72; }
+        50% { transform: translateY(3px); opacity: 1; }
+      }
+      @keyframes driftPetal1 {
+        0% { transform: translate(0px, -10px) rotate(0deg); opacity: 0; }
+        20% { opacity: 0.85; }
+        80% { opacity: 0.75; }
+        100% { transform: translate(-45px, 150px) rotate(130deg); opacity: 0; }
+      }
+      @keyframes driftPetal2 {
+        0% { transform: translate(0px, -12px) rotate(25deg); opacity: 0; }
+        20% { opacity: 0.7; }
+        80% { opacity: 0.65; }
+        100% { transform: translate(-60px, 155px) rotate(-110deg); opacity: 0; }
+      }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.25; }
+        50% { opacity: 0.95; }
+      }
+      @keyframes shimmerBar {
+        0% { transform: translateX(-320px); }
+        100% { transform: translateX(920px); }
+      }
+      .dot-pulse { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.2s ease-in-out infinite; }
+      .cursor-blink { animation: blinkCursor 1.1s steps(1) infinite; }
+      .prompt-bounce { animation: floatPrompt 1.8s ease-in-out infinite; }
+      .petal1 { animation: driftPetal1 7.5s linear infinite; }
+      .petal2 { animation: driftPetal2 9.2s linear 2.4s infinite; }
+      .petal3 { animation: driftPetal1 8.4s linear 4.6s infinite; }
+      .star1 { animation: twinkle 3.1s ease-in-out infinite; }
+      .star2 { animation: twinkle 4.0s ease-in-out 1.1s infinite; }
+      .star3 { animation: twinkle 2.7s ease-in-out 0.5s infinite; }
+      .shimmer { animation: shimmerBar 5.5s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Main Galgame Dialogue Box Frame -->
+  <g clip-path="url(#cardClip)">
+    <rect x="4" y="14" width="892" height="170" rx="16" fill="url(#bgGrad)"/>
+    <!-- Ambient atmospheric glows -->
+    <circle cx="130" cy="45" r="170" fill="url(#crimsonOrb)"/>
+    <circle cx="790" cy="145" r="190" fill="url(#tealOrb)"/>
+    <!-- Subtle tech grid lines -->
+    <g stroke="#4FD1C5" stroke-opacity="0.05" stroke-width="1">
+      <line x1="0" y1="60" x2="900" y2="60"/>
+      <line x1="0" y1="115" x2="900" y2="115"/>
+      <line x1="0" y1="165" x2="900" y2="165"/>
+      <line x1="220" y1="14" x2="220" y2="184"/>
+      <line x1="680" y1="14" x2="680" y2="184"/>
+    </g>
+    <!-- Animated top scan shimmer -->
+    <rect class="shimmer" x="0" y="14" width="260" height="2.5" fill="url(#scanGlow)"/>
+
+    <!-- Drifting crimson sakura petals -->
+    <path class="petal1" d="M760,24 C766,18 775,21 772,29 C769,34 762,32 760,24 Z" fill="#E8435E"/>
+    <path class="petal2" d="M845,20 C850,15 858,18 855,25 C852,29 846,27 845,20 Z" fill="#FF758F"/>
+    <path class="petal3" d="M620,18 C625,13 632,16 629,22 C626,26 621,24 620,18 Z" fill="#F6C86E"/>
+
+    <!-- Twinkling starlight diamonds -->
+    <path class="star1" d="M840,56 L843,62 L849,65 L843,68 L840,74 L837,68 L831,65 L837,62 Z" fill="#4FD1C5"/>
+    <path class="star2" d="M798,92 L800,96 L804,98 L800,100 L798,104 L796,100 L792,98 L796,96 Z" fill="#F6C86E"/>
+    <path class="star3" d="M52,146 L54,150 L58,152 L54,154 L52,158 L50,154 L46,152 L50,150 Z" fill="#E8435E"/>
+  </g>
+
+  <!-- Glowing Outer Border -->
+  <rect x="4" y="14" width="892" height="170" rx="16" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+
+  <!-- Inner ornamental corner brackets -->
+  <g stroke="#F6C86E" stroke-opacity="0.55" stroke-width="1.5" fill="none">
+    <path d="M18,38 L18,28 L28,28"/>
+    <path d="M872,28 L882,28 L882,38"/>
+    <path d="M18,160 L18,170 L28,170"/>
+    <path d="M872,170 L882,170 L882,160"/>
+  </g>
+
+  <!-- Galgame Speaker Nameplate overlapping top border -->
+  <g transform="translate(28, 2)">
+    <rect x="0" y="0" width="268" height="30" rx="15" fill="url(#namePill)" stroke="#F6C86E" stroke-width="1.2"/>
+    <text x="16" y="20" class="sans" font-size="13.5" font-weight="700" fill="#FFF7F8" letter-spacing="0.8">✦ YOKAS</text>
+    <text x="96" y="19.5" class="mono" font-size="12" fill="#FFE6EA" opacity="0.92">// @invincibility707</text>
+  </g>
+
+  <!-- Online Status Pill (top-right) -->
+  <g transform="translate(658, 28)">
+    <rect x="0" y="0" width="212" height="24" rx="12" fill="#0B131E" stroke="#4FD1C5" stroke-opacity="0.5" stroke-width="1"/>
+    <circle class="dot-pulse" cx="15" cy="12" r="4" fill="#4FD1C5"/>
+    <text x="27" y="16" class="mono" font-size="11" fill="#A6F4EC" letter-spacing="0.5">ONLINE · CODING IN 2.5D</text>
+  </g>
+
+  <!-- Main Dialogue Line -->
+  <text x="34" y="84" class="sans" font-size="21" font-weight="700" fill="#F5F7FF" letter-spacing="0.5">
+    <tspan fill="#E8435E">「</tspan>在 Direct3D 光影与二次元幻想的交界处，写下有趣的代码。<tspan fill="#4FD1C5">」</tspan><tspan class="cursor-blink" fill="#F6C86E" font-size="18"> ▍</tspan>
+  </text>
+
+  <!-- Role & Tech Subtitle -->
+  <text x="38" y="118" class="mono" font-size="13" fill="#B6C0D6" letter-spacing="0.3">
+    <tspan fill="#F6C86E">◆</tspan> .NET 10 &amp; Direct3D 11 图形工具
+    <tspan fill="#5E6882">  |  </tspan>
+    <tspan fill="#4FD1C5">◆</tspan> AstrBot 异步插件架构
+    <tspan fill="#5E6882">  |  </tspan>
+    <tspan fill="#E8435E">◆</tspan> MMD · Galgame · 炉石整活
+  </text>
+
+  <!-- Bottom separator + Galgame next-line prompt -->
+  <line x1="34" y1="142" x2="866" y2="142" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+  <text x="36" y="166" class="mono" font-size="11.5" fill="#8E98B3">
+    DIMENSION_ID: INVINCIBILITY-707  ·  PALETTE: CRIMSON × MINT × GOLD
+  </text>
+  <g class="prompt-bounce">
+    <text x="692" y="166" class="mono" font-size="11.5" font-weight="600" fill="#F6C86E">▼ SCROLL TO EXPLORE</text>
+  </g>
+</svg>
