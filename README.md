@@ -85,7 +85,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/AstrBot-0F131F?style=for-the-badge&logo=dependabot&logoColor=E8435E" alt="AstrBot" />
-  <img src="https://img.shields.io/badge/NapCatQQ-0F131F?style=for-the-badge&logo=tencentqq&logoColor=4FD1C5" alt="NapCatQQ" />
+  <img src="https://img.shields.io/badge/NapCatQQ-0F131F?style=for-the-badge&logo=qq&logoColor=4FD1C5" alt="NapCatQQ" />
   <img src="https://img.shields.io/badge/Pillow-0F131F?style=for-the-badge&logo=python&logoColor=F6C86E" alt="Pillow" />
   <img src="https://img.shields.io/badge/SQLite-0F131F?style=for-the-badge&logo=sqlite&logoColor=4FD1C5" alt="SQLite" />
   <img src="https://img.shields.io/badge/Docker-0F131F?style=for-the-badge&logo=docker&logoColor=64F4E6" alt="Docker" />
@@ -107,7 +107,7 @@
 <br />
 
 <a href="https://github.com/invincibility707">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=invincibility707&bg_color=0F131F&color=CBD5E1&line=E8435E&point=4FD1C5&area=true&area_color=E8435E&title_color=F6C86E&hide_border=true&custom_title=YOKAS%27s%20Contribution%20Pulse" alt="YOKAS Activity Graph" width="100%" />
+  <img src="https://raw.githubusercontent.com/invincibility707/invincibility707/output/github-activity-graph.svg" alt="YOKAS Contribution Pulse" width="100%" />
 </a>
 
 <br />

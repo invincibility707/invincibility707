@@ -17,6 +17,9 @@ jobs:
     timeout-minutes: 5
 
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
       - name: Generate github-contribution-grid-snake.svg
         uses: Platane/snk/svg-only@v3
         with:
@@ -25,7 +28,13 @@ jobs:
             dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=#E8435E&color_dots=#ebedf0,#fce7f3,#f9a8d4,#f472b6,#e8435e
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#4FD1C5&color_dots=#161b22,#3b1d2e,#7a2640,#b83350,#e8435e
 
-      - name: Push contribution snake to output branch
+      - name: Generate custom anime contribution pulse SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
+        run: python3 scripts/generate_activity_graph.py dist/github-activity-graph.svg
+
+      - name: Push contribution snake and pulse graph to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
