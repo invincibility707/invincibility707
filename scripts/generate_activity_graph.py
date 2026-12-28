@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Generate a custom anime-themed GitHub contribution pulse SVG graph.
+"""Generate the Jieyuan-themed (Sui's Garden of Grotesqueries) GitHub contribution pulse SVG.
 
 Uses only the Python standard library and GitHub's native GraphQL API so the
-profile README never depends on flaky third-party Vercel card services.
+profile README never depends on third-party Vercel card services.
 """
 
 from __future__ import annotations
@@ -43,7 +43,7 @@ def fetch_calendar(username: str, token: str) -> dict:
         headers={
             "Authorization": f"Bearer {token}",
             "Content-Type": "application/json",
-            "User-Agent": "invincibility707-profile-pulse",
+            "User-Agent": "invincibility707-jieyuan-pulse",
         },
         method="POST",
     )
@@ -79,7 +79,6 @@ def build_smooth_path(points: list[tuple[float, float]], base_y: float) -> tuple
     min_y = min(p[1] for p in points)
     max_y = base_y
 
-    # Fritsch-Carlson style tangent clamping so curves never dip below 0
     tangents = [0.0] * n
     slopes = []
     for i in range(n - 1):
@@ -117,14 +116,12 @@ def render_svg(calendar: dict, username: str) -> str:
     peak_val = max((d["contributionCount"] for d in window), default=0)
     streak = compute_current_streak(all_days)
 
-    # Chart geometry
     width, height = 900, 286
     left, right = 62, 864
-    top, bottom = 84, 232
+    top, bottom = 86, 232
     plot_w = right - left
     plot_h = bottom - top
 
-    # Nice integer Y ceiling (multiple of 4)
     y_max = max(4, int(math.ceil(max(peak_val, 1) / 4.0) * 4))
     y_ticks = [0, y_max // 4, y_max // 2, (y_max * 3) // 4, y_max]
 
@@ -137,22 +134,20 @@ def render_svg(calendar: dict, username: str) -> str:
 
     line_d, area_d = build_smooth_path(points, bottom)
 
-    # Grid lines & Y-axis labels
     grid_svg = []
     for val in y_ticks:
         gy = bottom - (val / y_max) * plot_h
-        stroke_op = "0.14" if val == 0 else "0.08"
+        stroke_op = "0.18" if val == 0 else "0.09"
         dash = "" if val == 0 else ' stroke-dasharray="4 4"'
         grid_svg.append(
             f'  <line x1="{left}" y1="{gy:.1f}" x2="{right}" y2="{gy:.1f}" '
-            f'stroke="#94A3B8" stroke-opacity="{stroke_op}" stroke-width="1"{dash}/>'
+            f'stroke="#DEC27A" stroke-opacity="{stroke_op}" stroke-width="1"{dash}/>'
         )
         grid_svg.append(
             f'  <text x="{left - 12}" y="{gy + 4:.1f}" text-anchor="end" '
-            f'class="mono" font-size="11" fill="#7D88A3">{val}</text>'
+            f'class="mono" font-size="11" fill="#9E9789">{val}</text>'
         )
 
-    # X-axis date labels (every 5 days + last day)
     x_labels = []
     tick_indices = list(range(0, count, 5))
     if count - 1 not in tick_indices:
@@ -165,10 +160,9 @@ def render_svg(calendar: dict, username: str) -> str:
         mmdd = window[idx]["date"][5:]
         x_labels.append(
             f'  <text x="{x:.1f}" y="{bottom + 24}" text-anchor="middle" '
-            f'class="mono" font-size="10.5" fill="#8C97B3">{mmdd}</text>'
+            f'class="mono" font-size="10.5" fill="#A69F90">{mmdd}</text>'
         )
 
-    # Data nodes & callouts for notable active days
     nodes_svg = []
     peak_labeled = False
     for i, day in enumerate(window):
@@ -176,7 +170,7 @@ def render_svg(calendar: dict, username: str) -> str:
         x, y = points[i]
         if c <= 0:
             nodes_svg.append(
-                f'  <circle cx="{x:.1f}" cy="{y:.1f}" r="2.1" fill="#2A3248" stroke="#475569" stroke-width="0.8"/>'
+                f'  <circle cx="{x:.1f}" cy="{y:.1f}" r="2.1" fill="#232B2D" stroke="#4D5B5C" stroke-width="0.8"/>'
             )
             continue
 
@@ -184,83 +178,85 @@ def render_svg(calendar: dict, username: str) -> str:
         if is_peak:
             peak_labeled = True
             nodes_svg.append(
-                f'  <circle class="node-pulse" cx="{x:.1f}" cy="{y:.1f}" r="9" fill="#F6C86E" fill-opacity="0.24"/>'
+                f'  <g transform="translate({x:.1f}, {y:.1f})"><circle class="node-pulse" cx="0" cy="0" r="9.5" fill="#DEC27A" fill-opacity="0.28"/></g>'
             )
             nodes_svg.append(
-                f'  <circle cx="{x:.1f}" cy="{y:.1f}" r="4.8" fill="#F6C86E" stroke="#0F131F" stroke-width="1.8"/>'
+                f'  <circle cx="{x:.1f}" cy="{y:.1f}" r="4.8" fill="#DEC27A" stroke="#0E1315" stroke-width="1.8"/>'
             )
             nodes_svg.append(
                 f'  <text x="{x:.1f}" y="{y - 12:.1f}" text-anchor="middle" '
-                f'class="mono" font-size="11" font-weight="700" fill="#F6C86E">{c}</text>'
+                f'class="mono" font-size="11" font-weight="700" fill="#F3DC9B">{c}</text>'
             )
         else:
             nodes_svg.append(
-                f'  <circle cx="{x:.1f}" cy="{y:.1f}" r="6.2" fill="#4FD1C5" fill-opacity="0.18"/>'
+                f'  <circle cx="{x:.1f}" cy="{y:.1f}" r="6.2" fill="#35C2AA" fill-opacity="0.20"/>'
             )
             nodes_svg.append(
-                f'  <circle cx="{x:.1f}" cy="{y:.1f}" r="3.8" fill="#4FD1C5" stroke="#0F131F" stroke-width="1.5"/>'
+                f'  <circle cx="{x:.1f}" cy="{y:.1f}" r="3.8" fill="#35C2AA" stroke="#0E1315" stroke-width="1.5"/>'
             )
             if c >= max(4, peak_val * 0.5):
                 nodes_svg.append(
                     f'  <text x="{x:.1f}" y="{y - 10:.1f}" text-anchor="middle" '
-                    f'class="mono" font-size="10.5" font-weight="600" fill="#A6F4EC">{c}</text>'
+                    f'class="mono" font-size="10.5" font-weight="600" fill="#9EEBE0">{c}</text>'
                 )
 
     range_label = f"{window[0]['date']} ~ {window[-1]['date']}" if window else ""
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" height="{height}" role="img" aria-label="{username} Contribution Pulse Graph">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" height="{height}" role="img" aria-label="{username} Jieyuan Contribution Pulse">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0E111B"/>
-      <stop offset="52%" stop-color="#141929"/>
-      <stop offset="100%" stop-color="#1A1628"/>
+      <stop offset="0%" stop-color="#0D1214"/>
+      <stop offset="52%" stop-color="#131A1D"/>
+      <stop offset="100%" stop-color="#19161A"/>
     </linearGradient>
     <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#E8435E" stop-opacity="0.82"/>
-      <stop offset="50%" stop-color="#F6C86E" stop-opacity="0.6"/>
-      <stop offset="100%" stop-color="#4FD1C5" stop-opacity="0.85"/>
+      <stop offset="0%" stop-color="#35C2AA" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#DEC27A" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#EA6A7A" stop-opacity="0.85"/>
     </linearGradient>
     <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#E8435E"/>
-      <stop offset="52%" stop-color="#F6C86E"/>
-      <stop offset="100%" stop-color="#4FD1C5"/>
+      <stop offset="0%" stop-color="#EA6A7A"/>
+      <stop offset="50%" stop-color="#DEC27A"/>
+      <stop offset="100%" stop-color="#35C2AA"/>
     </linearGradient>
     <linearGradient id="areaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#E8435E" stop-opacity="0.34"/>
-      <stop offset="55%" stop-color="#4FD1C5" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#0F131F" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#35C2AA" stop-opacity="0.30"/>
+      <stop offset="55%" stop-color="#DEC27A" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#0D1214" stop-opacity="0"/>
     </linearGradient>
     <style>
       .sans {{ font-family: 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }}
       .mono {{ font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }}
       @keyframes pulseRing {{
         0%, 100% {{ opacity: 0.25; transform: scale(1); }}
-        50% {{ opacity: 0.65; transform: scale(1.22); }}
+        50% {{ opacity: 0.68; transform: scale(1.22); }}
       }}
       .node-pulse {{ transform-box: fill-box; transform-origin: center; animation: pulseRing 2.6s ease-in-out infinite; }}
     </style>
   </defs>
 
-  <!-- Card Shell -->
+  <!-- Ink Scroll Card Shell -->
   <rect x="4" y="4" width="892" height="278" rx="16" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.4"/>
 
   <!-- Header Strip -->
-  <rect x="20" y="18" width="860" height="36" rx="9" fill="#0B0F1A" stroke="#FFFFFF" stroke-opacity="0.06"/>
-  <text x="34" y="40.5" class="mono" font-size="12.5" font-weight="700" fill="#F6C86E" letter-spacing="0.8">✦ YOKAS&apos;S CONTRIBUTION PULSE // 近 30 日贡献脉冲</text>
+  <rect x="20" y="18" width="860" height="36" rx="9" fill="#0A0E10" stroke="#DEC27A" stroke-opacity="0.16"/>
+  <rect x="30" y="25" width="22" height="22" rx="4" fill="#C93842"/>
+  <text x="41" y="40" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#FDF6EC">游</text>
+  <text x="62" y="40.5" class="sans" font-size="13" font-weight="700" fill="#F3DC9B" letter-spacing="0.8">界园游园轨迹 · 近 30 日贡献脉冲 <tspan class="mono" font-size="11" font-weight="400" fill="#8EA7A5">// PULSE</tspan></text>
 
   <!-- Live Stats Pills -->
   <g transform="translate(524, 24)">
-    <rect x="0" y="0" width="84" height="24" rx="7" fill="#1C1422" stroke="#E8435E" stroke-opacity="0.45"/>
-    <text x="42" y="15.5" text-anchor="middle" class="mono" font-size="10.5" fill="#FF9AA8">YEAR: {total_year}</text>
+    <rect x="0" y="0" width="84" height="24" rx="7" fill="#1F1519" stroke="#EA6A7A" stroke-opacity="0.5"/>
+    <text x="42" y="15.5" text-anchor="middle" class="mono" font-size="10.5" fill="#F8A8B3">本年: {total_year}</text>
 
-    <rect x="92" y="0" width="82" height="24" rx="7" fill="#13222A" stroke="#4FD1C5" stroke-opacity="0.45"/>
-    <text x="133" y="15.5" text-anchor="middle" class="mono" font-size="10.5" fill="#81E6D9">30D: {total_window}</text>
+    <rect x="92" y="0" width="82" height="24" rx="7" fill="#122222" stroke="#35C2AA" stroke-opacity="0.5"/>
+    <text x="133" y="15.5" text-anchor="middle" class="mono" font-size="10.5" fill="#8FE8DA">30日: {total_window}</text>
 
-    <rect x="182" y="0" width="80" height="24" rx="7" fill="#231E19" stroke="#F6C86E" stroke-opacity="0.45"/>
-    <text x="222" y="15.5" text-anchor="middle" class="mono" font-size="10.5" fill="#FCE09B">PEAK: {peak_val}</text>
+    <rect x="182" y="0" width="80" height="24" rx="7" fill="#211D15" stroke="#DEC27A" stroke-opacity="0.5"/>
+    <text x="222" y="15.5" text-anchor="middle" class="mono" font-size="10.5" fill="#F3DC9B">峰值: {peak_val}</text>
 
-    <rect x="270" y="0" width="76" height="24" rx="7" fill="#182032" stroke="#93C5FD" stroke-opacity="0.4"/>
-    <text x="308" y="15.5" text-anchor="middle" class="mono" font-size="10.5" fill="#BFDBFE">连击: {streak}d</text>
+    <rect x="270" y="0" width="76" height="24" rx="7" fill="#221417" stroke="#C93842" stroke-opacity="0.55"/>
+    <text x="308" y="15.5" text-anchor="middle" class="mono" font-size="10.5" fill="#F5B4B8">连击: {streak}d</text>
   </g>
 
   <!-- Grid & Y Axis -->
@@ -277,7 +273,7 @@ def render_svg(calendar: dict, username: str) -> str:
 {chr(10).join(x_labels)}
 
   <!-- Subtle Footer Metadata -->
-  <text x="864" y="273" text-anchor="end" class="mono" font-size="9.5" fill="#636E87">LIVE GRAPHQL DATA · {range_label}</text>
+  <text x="864" y="273" text-anchor="end" class="mono" font-size="9.5" fill="#777268">JIEYUAN LIVE GRAPHQL · {range_label}</text>
 </svg>
 """
 

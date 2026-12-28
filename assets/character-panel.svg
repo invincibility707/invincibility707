@@ -1,35 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 292" width="900" height="292" role="img" aria-label="YOKAS Character Status Card">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 302" width="900" height="302" role="img" aria-label="YOKAS Jieyuan Visitor Dossier">
   <defs>
     <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0F131F"/>
-      <stop offset="50%" stop-color="#14192A"/>
-      <stop offset="100%" stop-color="#191628"/>
+      <stop offset="0%" stop-color="#0D1214"/>
+      <stop offset="52%" stop-color="#131A1D"/>
+      <stop offset="100%" stop-color="#1A161A"/>
     </linearGradient>
     <linearGradient id="panelStroke" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#E8435E" stop-opacity="0.7"/>
-      <stop offset="50%" stop-color="#F6C86E" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#4FD1C5" stop-opacity="0.75"/>
+      <stop offset="0%" stop-color="#35C2AA" stop-opacity="0.78"/>
+      <stop offset="50%" stop-color="#DEC27A" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#EA6A7A" stop-opacity="0.78"/>
     </linearGradient>
     <linearGradient id="bar1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#E8435E"/>
-      <stop offset="100%" stop-color="#F6C86E"/>
+      <stop offset="0%" stop-color="#C93842"/>
+      <stop offset="100%" stop-color="#DEC27A"/>
     </linearGradient>
     <linearGradient id="bar2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38B2AC"/>
-      <stop offset="100%" stop-color="#64F4E6"/>
+      <stop offset="0%" stop-color="#1D9787"/>
+      <stop offset="100%" stop-color="#66E3CE"/>
     </linearGradient>
     <linearGradient id="bar3" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#E8435E"/>
-      <stop offset="100%" stop-color="#FF7EA5"/>
+      <stop offset="0%" stop-color="#EA6A7A"/>
+      <stop offset="100%" stop-color="#F3DC9B"/>
     </linearGradient>
     <linearGradient id="bar4" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#4FD1C5"/>
-      <stop offset="100%" stop-color="#F6C86E"/>
+      <stop offset="0%" stop-color="#35C2AA"/>
+      <stop offset="100%" stop-color="#DEC27A"/>
     </linearGradient>
     <linearGradient id="bar5" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#E8435E"/>
-      <stop offset="50%" stop-color="#F6C86E"/>
-      <stop offset="100%" stop-color="#4FD1C5"/>
+      <stop offset="0%" stop-color="#EA6A7A"/>
+      <stop offset="50%" stop-color="#DEC27A"/>
+      <stop offset="100%" stop-color="#35C2AA"/>
     </linearGradient>
     <style>
       .sans { font-family: 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
@@ -46,76 +46,70 @@
     </style>
   </defs>
 
-  <!-- Outer Card -->
-  <rect x="4" y="4" width="892" height="284" rx="16" fill="url(#panelBg)" stroke="url(#panelStroke)" stroke-width="1.4"/>
+  <rect x="4" y="4" width="892" height="294" rx="16" fill="url(#panelBg)" stroke="url(#panelStroke)" stroke-width="1.4"/>
 
-  <!-- Subtle Header Strip -->
-  <rect x="20" y="18" width="860" height="32" rx="8" fill="#0B0F1A" stroke="#FFFFFF" stroke-opacity="0.06"/>
-  <text x="34" y="39" class="mono" font-size="12.5" font-weight="700" fill="#F6C86E" letter-spacing="1">✦ ADVENTURER STATUS // 角色能力档案</text>
-  <text x="720" y="39" class="mono" font-size="11.5" fill="#4FD1C5">RANK: SSR · CREATOR</text>
+  <!-- Subtle Official CoinBox Watermark on bottom-left corner -->
+  <image href="data:image/png;base64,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" x="358" y="64" width="76" height="76" opacity="0.24"/>
 
-  <!-- Vertical Divider -->
-  <line x1="444" y1="68" x2="444" y2="268" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1" stroke-dasharray="4 4"/>
+  <!-- Header Strip -->
+  <rect x="20" y="18" width="860" height="34" rx="9" fill="#0A0E10" stroke="#DEC27A" stroke-opacity="0.16"/>
+  <rect x="30" y="24" width="22" height="22" rx="4" fill="#C93842"/>
+  <text x="41" y="39" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#FDF6EC">志</text>
+  <text x="62" y="39.5" class="sans" font-size="13" font-weight="700" fill="#F3DC9B" letter-spacing="0.8">岁的界园志异 · 游览者履历档案 <tspan class="mono" font-size="11" font-weight="400" fill="#8EA7A5">// VISITOR DOSSIER</tspan></text>
+  <text x="866" y="39.5" text-anchor="end" class="mono" font-size="11.5" fill="#35C2AA">罗德岛 · 满配游览者</text>
 
-  <!-- LEFT COLUMN: Profile Metadata -->
+  <line x1="444" y1="68" x2="444" y2="278" stroke="#DEC27A" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- LEFT COLUMN: Visitor Profile -->
   <g transform="translate(28, 72)">
-    <text x="0" y="14" class="mono" font-size="11" fill="#E8435E" font-weight="700" letter-spacing="1.2">PROFILE DATA</text>
+    <text x="0" y="14" class="mono" font-size="11" fill="#EA6A7A" font-weight="700" letter-spacing="1.2">VISITOR RECORD // 游览者名录</text>
 
-    <!-- Row 1 -->
-    <text x="0" y="44" class="sans" font-size="12.5" fill="#8C97B3">角色代号</text>
-    <text x="92" y="44" class="sans" font-size="13.5" font-weight="700" fill="#F4F6FB">YOKAS  <tspan class="mono" font-size="12" font-weight="400" fill="#4FD1C5">@invincibility707</tspan></text>
+    <text x="0" y="46" class="sans" font-size="12.5" fill="#9E9789">博士代号</text>
+    <text x="88" y="46" class="sans" font-size="13.5" font-weight="700" fill="#F2EDE2">YOKAS  <tspan class="mono" font-size="12" font-weight="400" fill="#35C2AA">@invincibility707</tspan></text>
 
-    <!-- Row 2 -->
-    <text x="0" y="74" class="sans" font-size="12.5" fill="#8C97B3">核心职业</text>
-    <text x="92" y="74" class="sans" font-size="13" fill="#E2E8F0">3D 图形工具开发者 × AstrBot 插件作者</text>
+    <text x="0" y="76" class="sans" font-size="12.5" fill="#9E9789">升变职阶</text>
+    <text x="88" y="76" class="sans" font-size="13" fill="#E3DDD0">3D 图形术师 × AstrBot 插件构筑者</text>
 
-    <!-- Row 3 -->
-    <text x="0" y="104" class="sans" font-size="12.5" fill="#8C97B3">主修领域</text>
-    <text x="92" y="104" class="sans" font-size="13" fill="#E2E8F0">MMD / PMX 渲染编辑 · 异步群聊机器人</text>
+    <text x="0" y="106" class="sans" font-size="12.5" fill="#9E9789">常驻界域</text>
+    <text x="88" y="106" class="sans" font-size="13" fill="#E3DDD0">Direct3D 11 / PMX 渲染 · 异步机器人</text>
 
-    <!-- Row 4 -->
-    <text x="0" y="134" class="sans" font-size="12.5" fill="#8C97B3">兴趣副本</text>
-    <text x="92" y="134" class="sans" font-size="13" fill="#E2E8F0">Galgame 巡礼 · 炉石整活 · 表情包工坊</text>
+    <text x="0" y="136" class="sans" font-size="12.5" fill="#9E9789">志异雅好</text>
+    <text x="88" y="136" class="sans" font-size="13" fill="#E3DDD0">明日方舟界园 · Galgame · 炉石整活</text>
 
-    <!-- Quote Box -->
-    <rect x="0" y="154" width="394" height="44" rx="10" fill="#1A1524" stroke="#E8435E" stroke-opacity="0.4" stroke-width="1"/>
-    <rect x="0" y="154" width="4" height="44" rx="2" fill="#E8435E"/>
-    <text x="16" y="173" class="sans" font-size="12" fill="#F6C86E" font-weight="600">✦ 角色羁绊语录</text>
-    <text x="16" y="190" class="sans" font-size="12" fill="#D5DCED">“从底层 Direct3D 着色到群聊整活插件，用代码把热爱变成现实。”</text>
+    <!-- Jieyuan Quote Scroll Box -->
+    <rect x="0" y="158" width="396" height="48" rx="10" fill="#181517" stroke="#DEC27A" stroke-opacity="0.35" stroke-width="1"/>
+    <rect x="0" y="158" width="4" height="48" rx="2" fill="#C93842"/>
+    <text x="16" y="177" class="sans" font-size="12" fill="#F3DC9B" font-weight="600">✦ 界园游园手记</text>
+    <text x="16" y="196" class="sans" font-size="12" fill="#D5CEC0">“界园一木一石皆成趣，程序一行一帧亦有光。”</text>
   </g>
 
-  <!-- RIGHT COLUMN: Skill Parameter Bars -->
+  <!-- RIGHT COLUMN: Operator Skill Masteries -->
   <g transform="translate(470, 72)">
-    <text x="0" y="14" class="mono" font-size="11" fill="#4FD1C5" font-weight="700" letter-spacing="1.2">SKILL PARAMETERS</text>
+    <text x="0" y="14" class="mono" font-size="11" fill="#35C2AA" font-weight="700" letter-spacing="1.2">MASTERY &amp; STATS // 专精与氛围值</text>
 
-    <!-- Skill 1 -->
-    <text x="0" y="42" class="sans" font-size="12.5" fill="#EEF2FF" font-weight="600">C# / .NET 10 / WPF / Direct3D 11</text>
-    <text x="398" y="42" text-anchor="end" class="mono" font-size="11.5" fill="#F6C86E">Lv.92</text>
-    <rect x="0" y="50" width="398" height="8" rx="4" fill="#0B0F1A"/>
-    <rect class="b1" x="0" y="50" width="366" height="8" rx="4" fill="url(#bar1)"/>
+    <text x="0" y="44" class="sans" font-size="12.5" fill="#F2EDE2" font-weight="600">C# / .NET 10 / WPF / Direct3D 11</text>
+    <text x="398" y="44" text-anchor="end" class="mono" font-size="11.5" fill="#F3DC9B">专精三 · M3</text>
+    <rect x="0" y="52" width="398" height="8" rx="4" fill="#0A0E10"/>
+    <rect class="b1" x="0" y="52" width="366" height="8" rx="4" fill="url(#bar1)"/>
 
-    <!-- Skill 2 -->
-    <text x="0" y="80" class="sans" font-size="12.5" fill="#EEF2FF" font-weight="600">Python / Asyncio / AstrBot 插件生态</text>
-    <text x="398" y="80" text-anchor="end" class="mono" font-size="11.5" fill="#64F4E6">Lv.95</text>
-    <rect x="0" y="88" width="398" height="8" rx="4" fill="#0B0F1A"/>
-    <rect class="b2" x="0" y="88" width="378" height="8" rx="4" fill="url(#bar2)"/>
+    <text x="0" y="82" class="sans" font-size="12.5" fill="#F2EDE2" font-weight="600">Python / Asyncio / AstrBot 插件生态</text>
+    <text x="398" y="82" text-anchor="end" class="mono" font-size="11.5" fill="#66E3CE">专精三 · M3</text>
+    <rect x="0" y="90" width="398" height="8" rx="4" fill="#0A0E10"/>
+    <rect class="b2" x="0" y="90" width="378" height="8" rx="4" fill="url(#bar2)"/>
 
-    <!-- Skill 3 -->
-    <text x="0" y="118" class="sans" font-size="12.5" fill="#EEF2FF" font-weight="600">MMD PMX 建模解析 / SIMD 物理引擎</text>
-    <text x="398" y="118" text-anchor="end" class="mono" font-size="11.5" fill="#FF7EA5">Lv.88</text>
-    <rect x="0" y="126" width="398" height="8" rx="4" fill="#0B0F1A"/>
-    <rect class="b3" x="0" y="126" width="350" height="8" rx="4" fill="url(#bar3)"/>
+    <text x="0" y="120" class="sans" font-size="12.5" fill="#F2EDE2" font-weight="600">MMD PMX 建模解析 / SIMD 物理引擎</text>
+    <text x="398" y="120" text-anchor="end" class="mono" font-size="11.5" fill="#F59AA6">精二 · Lv.90</text>
+    <rect x="0" y="128" width="398" height="8" rx="4" fill="#0A0E10"/>
+    <rect class="b3" x="0" y="128" width="350" height="8" rx="4" fill="url(#bar3)"/>
 
-    <!-- Skill 4 -->
-    <text x="0" y="156" class="sans" font-size="12.5" fill="#EEF2FF" font-weight="600">Pillow 动态卡片渲染 / GIF &amp; WebUI</text>
-    <text x="398" y="156" text-anchor="end" class="mono" font-size="11.5" fill="#4FD1C5">Lv.86</text>
-    <rect x="0" y="164" width="398" height="8" rx="4" fill="#0B0F1A"/>
-    <rect class="b4" x="0" y="164" width="342" height="8" rx="4" fill="url(#bar4)"/>
+    <text x="0" y="158" class="sans" font-size="12.5" fill="#F2EDE2" font-weight="600">Pillow 动态卡片渲染 / GIF &amp; WebUI</text>
+    <text x="398" y="158" text-anchor="end" class="mono" font-size="11.5" fill="#35C2AA">精二 · Lv.86</text>
+    <rect x="0" y="166" width="398" height="8" rx="4" fill="#0A0E10"/>
+    <rect class="b4" x="0" y="166" width="342" height="8" rx="4" fill="url(#bar4)"/>
 
-    <!-- Skill 5 -->
-    <text x="0" y="192" class="sans" font-size="12.5" fill="#EEF2FF" font-weight="600">二次元浓度 &amp; 群聊整活创造力</text>
-    <text x="398" y="192" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#F6C86E">MAX ∞</text>
-    <rect x="0" y="199" width="398" height="8" rx="4" fill="#0B0F1A"/>
-    <rect class="b5" x="0" y="199" width="398" height="8" rx="4" fill="url(#bar5)"/>
+    <text x="0" y="196" class="sans" font-size="12.5" fill="#F2EDE2" font-weight="600">界园游兴 &amp; 阿米娅三升变厨力</text>
+    <text x="398" y="196" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#F3DC9B">氛围 MAX ∞</text>
+    <rect x="0" y="203" width="398" height="8" rx="4" fill="#0A0E10"/>
+    <rect class="b5" x="0" y="203" width="398" height="8" rx="4" fill="url(#bar5)"/>
   </g>
 </svg>

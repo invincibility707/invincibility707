@@ -1,77 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 436 196" width="436" height="196" role="img" aria-label="Jimi Hearthstone Assistant Project Card">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 436 200" width="436" height="200" role="img" aria-label="Jimi Hearthstone Assistant Project Card">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#141422"/>
-      <stop offset="100%" stop-color="#1E1A22"/>
+      <stop offset="0%" stop-color="#0E1416"/>
+      <stop offset="100%" stop-color="#19161A"/>
     </linearGradient>
     <linearGradient id="stroke" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#F6C86E" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#E8435E" stop-opacity="0.75"/>
+      <stop offset="0%" stop-color="#1CB59C" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#C89B54" stop-opacity="0.72"/>
     </linearGradient>
     <linearGradient id="badge" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#D99B26"/>
-      <stop offset="100%" stop-color="#E8435E"/>
+      <stop offset="0%" stop-color="#1CB59C"/>
+      <stop offset="100%" stop-color="#C89B54"/>
     </linearGradient>
     <style>
       .sans { font-family: 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
       .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
-      @keyframes spinSlow {
-        0% { transform: rotate(0deg); }
-        100% { transform: rotate(360deg); }
+      @keyframes floatCoin {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-2.2px); }
       }
-      .swirl { transform-box: fill-box; transform-origin: center; animation: spinSlow 14s linear infinite; }
+      .coin-float { animation: floatCoin 3.2s ease-in-out infinite; }
     </style>
   </defs>
 
-  <rect x="3" y="3" width="430" height="190" rx="14" fill="url(#bg)" stroke="url(#stroke)" stroke-width="1.4"/>
-  <rect x="18" y="3" width="120" height="3" rx="1.5" fill="#F6C86E"/>
+  <rect x="3" y="3" width="430" height="194" rx="14" fill="url(#bg)" stroke="url(#stroke)" stroke-width="1.4"/>
+  <rect x="18" y="3" width="124" height="3" rx="1.5" fill="#1CB59C"/>
 
-  <!-- Icon Box -->
+  <!-- Corner brackets -->
+  <g stroke="#DEC27A" stroke-opacity="0.38" stroke-width="1.2" fill="none">
+    <path d="M12,20 L12,12 L20,12"/>
+    <path d="M416,12 L424,12 L424,20"/>
+    <path d="M12,180 L12,188 L20,188"/>
+    <path d="M416,188 L424,188 L424,180"/>
+  </g>
+
+  <!-- Official PRTS Coin Icon Box -->
   <g transform="translate(20, 20)">
-    <rect x="0" y="0" width="42" height="42" rx="11" fill="#261F1C" stroke="#F6C86E" stroke-opacity="0.55"/>
-    <!-- Arcane Swirl / Card Icon -->
-    <g transform="translate(21, 21)">
-      <g class="swirl" fill="none" stroke-width="1.7">
-        <circle cx="0" cy="0" r="10.5" stroke="#F6C86E" stroke-dasharray="14 6"/>
-        <circle cx="0" cy="0" r="5.5" stroke="#4FD1C5"/>
-        <circle cx="0" cy="0" r="2" fill="#E8435E"/>
+    <rect x="0" y="0" width="44" height="44" rx="11" fill="#14191C" stroke="#1CB59C" stroke-opacity="0.5"/>
+    <g transform="translate(4, 4)">
+      <g class="coin-float">
+        <image href="data:image/png;base64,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" x="0" y="0" width="36" height="36"/>
       </g>
     </g>
   </g>
 
-  <text x="74" y="39" class="sans" font-size="17" font-weight="700" fill="#F8FAFC">基米炉石传说助手</text>
-  <text x="74" y="57" class="mono" font-size="11" fill="#F6C86E">astrbot_plugin_jimi_hearthstone</text>
+  <text x="76" y="40" class="sans" font-size="17" font-weight="700" fill="#F2EDE2">基米炉石传说助手</text>
+  <text x="76" y="58" class="mono" font-size="11.2" fill="#8FE8DA">astrbot_plugin_jimi_hearthstone</text>
 
-  <g transform="translate(302, 21)">
-    <rect x="0" y="0" width="114" height="22" rx="11" fill="url(#badge)"/>
-    <text x="57" y="14.8" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#FFFDF5">SSR · TAVERN</text>
+  <g transform="translate(300, 21)">
+    <rect x="0" y="0" width="116" height="22" rx="11" fill="url(#badge)"/>
+    <text x="58" y="15" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFF9F2">衡钱 · 奇物</text>
   </g>
 
-  <line x1="20" y1="74" x2="416" y2="74" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <line x1="20" y1="76" x2="416" y2="76" stroke="#DEC27A" stroke-opacity="0.14"/>
 
-  <text x="22" y="98" class="sans" font-size="12.5" fill="#D4DCEF">
-    <tspan fill="#F6C86E">▸</tspan> 查卡组/单卡/卡组榜 · 复刻暴雪保底开包与欧非榜
-  </text>
-  <text x="22" y="120" class="sans" font-size="12.5" fill="#D4DCEF">
-    <tspan fill="#E8435E">▸</tspan> 尤格萨隆施法演出 &amp; 双人 PVP 傻龙决斗战报图
-  </text>
-  <text x="22" y="142" class="sans" font-size="12.5" fill="#9AA5BF">
-    <tspan fill="#4FD1C5">▸</tspan> 残图猜卡 · 限时辨真假卡 · AI 群友造卡与毒舌锐评
-  </text>
+  <text x="22" y="100" class="sans" font-size="12.5" fill="#DCD6C8"><tspan fill="#DEC27A">▸</tspan> 查卡组/单卡/卡组榜 · 复刻暴雪保底开包与欧非榜</text>
+  <text x="22" y="122" class="sans" font-size="12.5" fill="#DCD6C8"><tspan fill="#35C2AA">▸</tspan> 尤格萨隆施法演出 &amp; 双人 PVP 傻龙决斗战报图</text>
+  <text x="22" y="144" class="sans" font-size="12.5" fill="#A69F90"><tspan fill="#EA6A7A">▸</tspan> 残图猜卡 · 限时辨真假卡 · AI 群友造卡与毒舌锐评</text>
 
-  <g transform="translate(20, 158)">
-    <rect x="0" y="0" width="60" height="21" rx="6" fill="#172430" stroke="#4FD1C5" stroke-opacity="0.45"/>
-    <text x="30" y="14" text-anchor="middle" class="mono" font-size="10.5" fill="#81E6D9">Python</text>
-
-    <rect x="68" y="0" width="70" height="21" rx="6" fill="#25201D" stroke="#F6C86E" stroke-opacity="0.45"/>
-    <text x="103" y="14" text-anchor="middle" class="mono" font-size="10.5" fill="#FCE09B">AstrBot</text>
-
-    <rect x="146" y="0" width="58" height="21" rx="6" fill="#251926" stroke="#E8435E" stroke-opacity="0.45"/>
-    <text x="175" y="14" text-anchor="middle" class="mono" font-size="10.5" fill="#FF9AA8">Pillow</text>
-
-    <rect x="212" y="0" width="58" height="21" rx="6" fill="#1D2234" stroke="#8C97B3" stroke-opacity="0.35"/>
-    <text x="241" y="14" text-anchor="middle" class="mono" font-size="10.5" fill="#CBD5E1">AI DIY</text>
-
-    <text x="396" y="14.5" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#F6C86E">VIEW REPO ↗</text>
+  <g transform="translate(20, 161)">
+    <rect x="0" y="0" width="58" height="21" rx="6" fill="#132224" stroke="#8FE8DA" stroke-opacity="0.4"/>
+    <text x="29.0" y="14" text-anchor="middle" class="mono" font-size="10.5" fill="#8FE8DA">Python</text>
+    <rect x="66" y="0" width="68" height="21" rx="6" fill="#221D15" stroke="#F3DC9B" stroke-opacity="0.4"/>
+    <text x="100.0" y="14" text-anchor="middle" class="mono" font-size="10.5" fill="#F3DC9B">AstrBot</text>
+    <rect x="142" y="0" width="58" height="21" rx="6" fill="#22161B" stroke="#F8A8B3" stroke-opacity="0.4"/>
+    <text x="171.0" y="14" text-anchor="middle" class="mono" font-size="10.5" fill="#F8A8B3">Pillow</text>
+    <rect x="208" y="0" width="56" height="21" rx="6" fill="#1B1F24" stroke="#D5CEC0" stroke-opacity="0.4"/>
+    <text x="236.0" y="14" text-anchor="middle" class="mono" font-size="10.5" fill="#D5CEC0">AI DIY</text>
+    <text x="396" y="14.5" text-anchor="end" class="sans" font-size="11.5" font-weight="600" fill="#F3DC9B">阅览卷宗 ↗</text>
   </g>
 </svg>
