@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 34" width="96" height="34" role="img" aria-label="Git">
+  <defs>
+    <style>
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    </style>
+  </defs>
+  <rect x="1.2" y="1.2" width="93.6" height="31.6" rx="9" fill="#FAF7F0" stroke="#C6A45B" stroke-opacity="0.48" stroke-width="1.2"/>
+  <rect x="4" y="4" width="26" height="26" rx="6.5" fill="#EFE9DA" stroke="#C0313A" stroke-opacity="0.32" stroke-width="1"/>
+  <g transform="translate(8, 7.5)">
+    <circle cx="5.5" cy="4.8" r="1.9" fill="none" stroke="#C0313A" stroke-width="1.5"/><circle cx="5.5" cy="14.2" r="1.9" fill="none" stroke="#C0313A" stroke-width="1.5"/><circle cx="13" cy="8.2" r="1.9" fill="none" stroke="#C0313A" stroke-width="1.5"/><line x1="5.5" y1="6.7" x2="5.5" y2="12.3" stroke="#C0313A" stroke-width="1.5"/><path d="M5.5,12.3 C5.5,9.8 11,10.6 12.2,9.6" fill="none" stroke="#C0313A" stroke-width="1.5"/>
+  </g>
+  <text x="63.0" y="21.2" text-anchor="middle" class="sans" font-size="12.2" font-weight="600" fill="#1E272A" letter-spacing="0.2">Git</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 118 34" width="118" height="34" role="img" aria-label="Python">
+  <defs>
+    <style>
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    </style>
+  </defs>
+  <rect x="1.2" y="1.2" width="115.6" height="31.6" rx="9" fill="#11171A" stroke="#DEC27A" stroke-opacity="0.28" stroke-width="1.2"/>
+  <rect x="4" y="4" width="26" height="26" rx="6.5" fill="#0B1012" stroke="#35C2AA" stroke-opacity="0.32" stroke-width="1"/>
+  <g transform="translate(8, 7.5)">
+    <path d="M9,2.2 C6,2.2 6,3.8 6,5.2 L6,7 L11.5,7 C13,7 14,7.8 14,9.5 C14,11.2 13,12 11.5,12 L6.5,12 C5,12 4,11.2 4,9.5 C4,7.8 5,7 6.5,7" fill="none" stroke="#35C2AA" stroke-width="1.5" stroke-linecap="round"/><path d="M9,16.8 C12,16.8 12,15.2 12,13.8 L12,12" fill="none" stroke="#35C2AA" stroke-width="1.5" stroke-linecap="round"/><circle cx="7.7" cy="4.6" r="0.9" fill="#35C2AA"/><circle cx="10.3" cy="14.4" r="0.9" fill="#35C2AA"/>
+  </g>
+  <text x="74.0" y="21.2" text-anchor="middle" class="sans" font-size="12.2" font-weight="600" fill="#F2EDE2" letter-spacing="0.2">Python</text>
+</svg>

@@ -7,111 +7,212 @@
 
 <br />
 
-<!-- ==================== JIEYUAN SCROLL DIALOGUE HEADER ==================== -->
-<img src="./assets/hero-header.svg" alt="博士 · YOKAS // @invincibility707 界园手记" width="100%" />
+<!-- ==================== EDITORIAL SCROLL HEADER ==================== -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-header-light.svg" />
+  <img src="./assets/hero-header-light.svg" alt="YOKAS // @invincibility707 界园手记" width="100%" />
+</picture>
+
+<br /><br />
+
+<!-- ==================== 01 · LIVE GITHUB TELEMETRY ==================== -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-01-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-01-light.svg" />
+  <img src="./assets/section-01-light.svg" alt="01 开源实绩" width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/invincibility707/invincibility707/output/github-telemetry-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/invincibility707/invincibility707/output/github-telemetry-light.svg" />
+  <img src="https://raw.githubusercontent.com/invincibility707/invincibility707/output/github-telemetry-light.svg" alt="YOKAS 开源实绩与语言分布" width="100%" />
+</picture>
+
+<br /><br />
+
+<!-- ==================== 02 · FEATURED CREATIONS (BORDERLESS 2x2 GRID) ==================== -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-02-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-02-light.svg" />
+  <img src="./assets/section-02-light.svg" alt="02 珍玩集册" width="100%" />
+</picture>
+
+<p align="center">
+  <a href="https://github.com/invincibility707/PmxStudio">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-pmxstudio-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-pmxstudio-light.svg" />
+      <img src="./assets/card-pmxstudio-light.svg" alt="PmxStudio — 花钱·秘藏" width="49%" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://github.com/invincibility707/astrbot_plugin_galgame">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-galgame-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-galgame-light.svg" />
+      <img src="./assets/card-galgame-light.svg" alt="Galgame 盒子 — 花钱·雅集" width="49%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/invincibility707/invincibility707-astrbot_plugin_jimi_hearthstone">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-hearthstone-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-hearthstone-light.svg" />
+      <img src="./assets/card-hearthstone-light.svg" alt="基米炉石传说助手 — 衡钱·奇物" width="49%" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://github.com/invincibility707/astrbot_plugin_petpet">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-petpet-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-petpet-light.svg" />
+      <img src="./assets/card-petpet-light.svg" alt="摸摸头生成器 — 厉钱·趣玩" width="49%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/invincibility707?tab=repositories">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-all-repos-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-all-repos-light.svg" />
+      <img src="./assets/btn-all-repos-light.svg" alt="游览全部公开仓库" height="36" />
+    </picture>
+  </a>
+</p>
 
 <br />
 
-<!-- ==================== QUICK STATUS BADGES ==================== -->
-<p>
-  <a href="https://github.com/invincibility707?tab=repositories">
-    <img src="https://img.shields.io/badge/博士_·_YOKAS-@invincibility707-C93842?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1214" alt="GitHub Profile" />
-  </a>
-  <a href="https://github.com/invincibility707/PmxStudio">
-    <img src="https://img.shields.io/badge/3D_Graphics-.NET_10_%C2%B7_D3D11-DEC27A?style=for-the-badge&logo=dotnet&logoColor=DEC27A&labelColor=0D1214" alt="3D Graphics" />
-  </a>
-  <a href="https://github.com/invincibility707?tab=repositories&language=python">
-    <img src="https://img.shields.io/badge/AstrBot-Plugin_Creator-35C2AA?style=for-the-badge&logo=python&logoColor=35C2AA&labelColor=0D1214" alt="AstrBot Creator" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=invincibility707&label=VISITORS&color=EA6A7A&labelColor=0D1214&style=for-the-badge" alt="Profile Views" />
-</p>
+<!-- ==================== 03 · ARSENAL & LOADOUT (CLICKABLE OFFICIAL LINKS) ==================== -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-03-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-03-light.svg" />
+  <img src="./assets/section-03-light.svg" alt="03 随身装备" width="100%" />
+</picture>
 
-<img src="./assets/divider.svg" alt="divider" width="100%" />
-
-<!-- ==================== JIEYUAN VISITOR DOSSIER ==================== -->
-<img src="./assets/character-panel.svg" alt="岁的界园志异 · 游览者履历档案" width="100%" />
-
-<img src="./assets/divider.svg" alt="divider" width="100%" />
-
-<!-- ==================== FEATURED TREASURES (珍玩集册) ==================== -->
-<h3>✦ 界园珍玩集册 · FEATURED CREATIONS ✦</h3>
-
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/invincibility707/PmxStudio">
-        <img src="./assets/card-pmxstudio.svg" alt="PmxStudio — 花钱·秘藏" width="100%" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/invincibility707/astrbot_plugin_galgame">
-        <img src="./assets/card-galgame.svg" alt="Galgame 盒子 — 花钱·雅集" width="100%" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/invincibility707/invincibility707-astrbot_plugin_jimi_hearthstone">
-        <img src="./assets/card-hearthstone.svg" alt="基米炉石传说助手 — 衡钱·奇物" width="100%" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/invincibility707/astrbot_plugin_petpet">
-        <img src="./assets/card-petpet.svg" alt="摸摸头生成器 — 厉钱·趣玩" width="100%" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-<p>
-  <a href="https://github.com/invincibility707?tab=repositories">
-    <img src="https://img.shields.io/badge/%E2%9C%A6_%E6%B8%B8%E8%A7%88%E5%85%A8%E9%83%A8%E5%85%AC%E5%BC%80%E4%BB%93%E5%BA%93-Explore_All_Repositories_%E2%86%92-C93842?style=for-the-badge&labelColor=131A1D" alt="Explore All Repositories" />
+<p align="center">
+  <a href="https://learn.microsoft.com/dotnet/csharp/" title="C# Official Documentation">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/csharp-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/badges/csharp-light.svg" />
+      <img src="./assets/badges/csharp-light.svg" alt="C#" height="34" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://dotnet.microsoft.com/" title=".NET Official Website">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/dotnet-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/badges/dotnet-light.svg" />
+      <img src="./assets/badges/dotnet-light.svg" alt=".NET 10" height="34" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://github.com/dotnet/wpf" title="WPF Official Repository">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/wpf-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/badges/wpf-light.svg" />
+      <img src="./assets/badges/wpf-light.svg" alt="WPF" height="34" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://learn.microsoft.com/windows/win32/direct3d11/atoc-dx-graphics-direct3d-11" title="Direct3D 11 Official Documentation">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/direct3d-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/badges/direct3d-light.svg" />
+      <img src="./assets/badges/direct3d-light.svg" alt="Direct3D 11" height="34" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://www.python.org/" title="Python Official Website">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/python-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/badges/python-light.svg" />
+      <img src="./assets/badges/python-light.svg" alt="Python" height="34" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://docs.python.org/3/library/asyncio.html" title="Python Asyncio Documentation">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/asyncio-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/badges/asyncio-light.svg" />
+      <img src="./assets/badges/asyncio-light.svg" alt="Asyncio" height="34" />
+    </picture>
   </a>
 </p>
 
-<img src="./assets/divider.svg" alt="divider" width="100%" />
-
-<!-- ==================== ARSENAL & LOADOUT ==================== -->
-<h3>✦ 随身珍藏与装备 · ARSENAL &amp; LOADOUT ✦</h3>
-
-<p>
-  <img src="https://img.shields.io/badge/C%23-0D1214?style=for-the-badge&logo=dotnet&logoColor=EA6A7A" alt="C#" />
-  <img src="https://img.shields.io/badge/.NET_10-0D1214?style=for-the-badge&logo=dotnet&logoColor=DEC27A" alt=".NET 10" />
-  <img src="https://img.shields.io/badge/WPF-0D1214?style=for-the-badge&logo=dotnet&logoColor=35C2AA" alt="WPF" />
-  <img src="https://img.shields.io/badge/Direct3D_11-0D1214?style=for-the-badge&logo=webgl&logoColor=EA6A7A" alt="Direct3D 11" />
-  <img src="https://img.shields.io/badge/Python-0D1214?style=for-the-badge&logo=python&logoColor=35C2AA" alt="Python" />
-  <img src="https://img.shields.io/badge/Asyncio-0D1214?style=for-the-badge&logo=python&logoColor=DEC27A" alt="Asyncio" />
+<p align="center">
+  <a href="https://github.com/AstrBotDevs/AstrBot" title="AstrBot Official Repository">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/astrbot-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/badges/astrbot-light.svg" />
+      <img src="./assets/badges/astrbot-light.svg" alt="AstrBot" height="34" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://github.com/NapNeko/NapCatQQ" title="NapCatQQ Official Repository">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/napcatqq-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/badges/napcatqq-light.svg" />
+      <img src="./assets/badges/napcatqq-light.svg" alt="NapCatQQ" height="34" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://python-pillow.org/" title="Pillow Official Website">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/pillow-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/badges/pillow-light.svg" />
+      <img src="./assets/badges/pillow-light.svg" alt="Pillow" height="34" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://www.sqlite.org/" title="SQLite Official Website">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/sqlite-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/badges/sqlite-light.svg" />
+      <img src="./assets/badges/sqlite-light.svg" alt="SQLite" height="34" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://www.docker.com/" title="Docker Official Website">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/docker-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/badges/docker-light.svg" />
+      <img src="./assets/badges/docker-light.svg" alt="Docker" height="34" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://git-scm.com/" title="Git Official Website">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/git-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/badges/git-light.svg" />
+      <img src="./assets/badges/git-light.svg" alt="Git" height="34" />
+    </picture>
+  </a>
 </p>
 
-<p>
-  <img src="https://img.shields.io/badge/AstrBot-0D1214?style=for-the-badge&logo=dependabot&logoColor=EA6A7A" alt="AstrBot" />
-  <img src="https://img.shields.io/badge/NapCatQQ-0D1214?style=for-the-badge&logo=qq&logoColor=35C2AA" alt="NapCatQQ" />
-  <img src="https://img.shields.io/badge/Pillow-0D1214?style=for-the-badge&logo=python&logoColor=DEC27A" alt="Pillow" />
-  <img src="https://img.shields.io/badge/SQLite-0D1214?style=for-the-badge&logo=sqlite&logoColor=35C2AA" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Docker-0D1214?style=for-the-badge&logo=docker&logoColor=66E3CE" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-0D1214?style=for-the-badge&logo=git&logoColor=C93842" alt="Git" />
-</p>
+<br />
 
-<img src="./assets/divider.svg" alt="divider" width="100%" />
-
-<!-- ==================== JIEYUAN ACTIVITY & SNAKE ==================== -->
-<h3>✦ 界园游园轨迹 · DIMENSION ACTIVITY ✦</h3>
+<!-- ==================== 04 · DIMENSION ACTIVITY ==================== -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-04-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-04-light.svg" />
+  <img src="./assets/section-04-light.svg" alt="04 游园轨迹" width="100%" />
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/invincibility707/invincibility707/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/invincibility707/invincibility707/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/invincibility707/invincibility707/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/invincibility707/invincibility707/output/github-contribution-grid-snake.svg" width="100%" />
 </picture>
 
 <br />
 
 <a href="https://github.com/invincibility707">
-  <img src="https://raw.githubusercontent.com/invincibility707/invincibility707/output/github-activity-graph.svg" alt="YOKAS 界园贡献脉冲曲线" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/invincibility707/invincibility707/output/github-activity-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/invincibility707/invincibility707/output/github-activity-graph-light.svg" />
+    <img src="https://raw.githubusercontent.com/invincibility707/invincibility707/output/github-activity-graph-light.svg" alt="YOKAS 界园贡献脉冲曲线" width="100%" />
+  </picture>
 </a>
 
-<br />
+<br /><br />
 
 <!-- ==================== JIEYUAN INK WAVE FOOTER ==================== -->
-<img src="./assets/footer-wave.svg" alt="于万千宇宙之中 · 静候博士再次莅临界园" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-wave-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-wave-light.svg" />
+  <img src="./assets/footer-wave-light.svg" alt="于万千宇宙之中 · 静候博士再次莅临界园" width="100%" />
+</picture>
 
 </div>

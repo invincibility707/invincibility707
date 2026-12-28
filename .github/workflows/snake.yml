@@ -28,11 +28,11 @@ jobs:
             dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=#C93842&color_dots=#ebedf0,#d6ece8,#7fd1c3,#dec27a,#ea6a7a
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#35C2AA&color_dots=#161b22,#203333,#2c635b,#b89c5d,#ea6a7a
 
-      - name: Generate custom anime contribution pulse SVG
+      - name: Generate dual-theme Jieyuan telemetry and contribution pulse SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
-        run: python3 scripts/generate_activity_graph.py dist/github-activity-graph.svg
+        run: python3 scripts/generate_profile_svgs.py dist
 
       - name: Push contribution snake and pulse graph to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0

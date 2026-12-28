@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 36" width="340" height="36" role="img" aria-label="游览全部公开仓库">
+  <defs>
+    <linearGradient id="ctaBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FAF6EC"/>
+      <stop offset="100%" stop-color="#F8EFEA"/>
+    </linearGradient>
+    <linearGradient id="ctaStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E9B87" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#C49E52" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#D45264" stop-opacity="0.75"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="336" height="32" rx="16" fill="url(#ctaBg)" stroke="url(#ctaStroke)" stroke-width="1.2"/>
+  <text x="170" y="22.2" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#1C2427">
+    <tspan fill="#C0313A">✦</tspan>  游览全部公开仓库 <tspan class="mono" font-size="11" fill="#777F80">· ALL REPOSITORIES</tspan> <tspan fill="#148774">→</tspan>
+  </text>
+</svg>

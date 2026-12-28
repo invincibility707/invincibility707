@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 436 200" width="436" height="200" role="img" aria-label="Galgame 盒子">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E1416"/>
+      <stop offset="100%" stop-color="#18161A"/>
+    </linearGradient>
+    <linearGradient id="stroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DF5E7E" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#1CB59C" stop-opacity="0.82"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DF5E7E"/>
+      <stop offset="100%" stop-color="#1CB59C"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
+      @keyframes floatCoin {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-2px); }
+      }
+      .coin-float { animation: floatCoin 3.2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect x="3" y="3" width="430" height="194" rx="14" fill="url(#bg)" stroke="url(#stroke)" stroke-width="1.35"/>
+  <rect x="18" y="3" width="118" height="2.6" rx="1.3" fill="#DF5E7E"/>
+
+  <g stroke="#DEC27A" stroke-opacity="0.38" stroke-width="1.1" fill="none">
+    <path d="M12,20 L12,12 L20,12"/>
+    <path d="M416,12 L424,12 L424,20"/>
+    <path d="M12,180 L12,188 L20,188"/>
+    <path d="M416,188 L424,188 L424,180"/>
+  </g>
+
+  <g transform="translate(20, 20)">
+    <rect x="0" y="0" width="44" height="44" rx="11" fill="#141A1D" stroke="#DF5E7E" stroke-opacity="0.45"/>
+    <g transform="translate(4, 4)">
+      <g class="coin-float">
+        <image href="data:image/png;base64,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" x="0" y="0" width="36" height="36"/>
+      </g>
+    </g>
+  </g>
+
+  <text x="76" y="40" class="sans" font-size="17" font-weight="700" fill="#F2EDE2">Galgame 盒子</text>
+  <text x="76" y="58" class="mono" font-size="11.2" fill="#EA6A7A">astrbot_plugin_galgame</text>
+
+  <g transform="translate(302, 21)">
+    <rect x="0" y="0" width="114" height="22" rx="11" fill="url(#badge)"/>
+    <text x="57" y="15" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFFDF9">花钱 · 雅集</text>
+  </g>
+
+  <line x1="20" y1="76" x2="416" y2="76" stroke="#DEC27A" stroke-opacity="0.14"/>
+
+  <text x="22" y="100" class="sans" font-size="12.5" fill="#DDD7C9"><tspan fill="#EA6A7A">▸</tspan> 聚合月幕 Galgame (YMGal)、Bangumi 与 VNDB</text>
+  <text x="22" y="122" class="sans" font-size="12.5" fill="#DDD7C9"><tspan fill="#35C2AA">▸</tspan> 一键模糊检索作品剧情、角色立绘与制作会社</text>
+  <text x="22" y="144" class="sans" font-size="12.5" fill="#A69F90"><tspan fill="#F3DC9B">▸</tspan> 自适应单条图文与 QQ 合并转发精排版卡片</text>
+
+  <g transform="translate(20, 161)">
+    <rect x="0" y="0" width="58" height="21" rx="6" fill="#132224" stroke="#8FE8DA" stroke-opacity="0.35"/>
+    <text x="29.0" y="14" text-anchor="middle" class="mono" font-size="10.5" fill="#8FE8DA">Python</text>
+    <rect x="66" y="0" width="68" height="21" rx="6" fill="#22161B" stroke="#F8A8B3" stroke-opacity="0.35"/>
+    <text x="100.0" y="14" text-anchor="middle" class="mono" font-size="10.5" fill="#F8A8B3">AstrBot</text>
+    <rect x="142" y="0" width="56" height="21" rx="6" fill="#221D15" stroke="#F3DC9B" stroke-opacity="0.35"/>
+    <text x="170.0" y="14" text-anchor="middle" class="mono" font-size="10.5" fill="#F3DC9B">YMGal</text>
+    <rect x="206" y="0" width="52" height="21" rx="6" fill="#1B1F24" stroke="#D5CEC0" stroke-opacity="0.35"/>
+    <text x="232.0" y="14" text-anchor="middle" class="mono" font-size="10.5" fill="#D5CEC0">VNDB</text>
+    <text x="396" y="14.5" text-anchor="end" class="sans" font-size="11.5" font-weight="600" fill="#F3DC9B">阅览卷宗 ↗</text>
+  </g>
+</svg>
