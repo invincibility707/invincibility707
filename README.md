@@ -2,7 +2,7 @@
 
 <!-- ==================== JIEYUAN × AMIYA TRIPTYCH BANNER ==================== -->
 <a href="https://github.com/invincibility707">
-  <img src="./assets/hero-banner.png" alt="岁的界园志异 × 阿米娅三升变皮肤主视觉横幅" width="100%" />
+  <img src="./assets/hero-banner.webp" alt="岁的界园志异 × 阿米娅三升变动态主视觉横幅" width="100%" />
 </a>
 
 <br />
