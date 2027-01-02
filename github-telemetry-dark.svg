@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 286" width="900" height="286" role="img" aria-label="invincibility707 Live GitHub Telemetry">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1214"/>
+      <stop offset="52%" stop-color="#131A1D"/>
+      <stop offset="100%" stop-color="#1A161A"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#35C2AA" stop-opacity="0.82"/>
+      <stop offset="50%" stop-color="#DEC27A" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#EA6A7A" stop-opacity="0.82"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Card Shell -->
+  <rect x="4" y="4" width="892" height="278" rx="16" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.35"/>
+
+  <!-- Header Strip -->
+  <rect x="20" y="18" width="860" height="36" rx="9" fill="#0A0E10" stroke="#DEC27A" stroke-opacity="0.18"/>
+  <rect x="30" y="25" width="22" height="22" rx="4" fill="#C93842"/>
+  <text x="41" y="40" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#FDF6EC">录</text>
+  <text x="62" y="40.5" class="sans" font-size="13" font-weight="700" fill="#F2EDE2" letter-spacing="0.6">开源实绩与语言分布 <tspan class="mono" font-size="11" font-weight="400" fill="#8A8D8E">// LIVE GITHUB TELEMETRY</tspan></text>
+  <text x="866" y="40.5" text-anchor="end" class="mono" font-size="11" fill="#35C2AA">AUTO-SYNCED VIA GRAPHQL · 2027-01-02</text>
+
+  <!-- Vertical Separator -->
+  <line x1="452" y1="68" x2="452" y2="262" stroke="#DEC27A" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- LEFT COLUMN: Real Language Byte Distribution -->
+  <text x="32" y="82" class="mono" font-size="10.8" font-weight="700" fill="#EA6A7A" letter-spacing="1.1">LANGUAGE DISTRIBUTION // 原创仓库代码占比</text>
+
+  <!-- Donut Track & Slices -->
+  <circle cx="108.0" cy="174.0" r="56.0" fill="none" stroke="#1E2629" stroke-width="14"/>
+  <circle cx="108.0" cy="174.0" r="56.0" fill="none" stroke="#35C2AA" stroke-width="14" stroke-linecap="butt" stroke-dasharray="184.50 351.86" stroke-dashoffset="-0.00" transform="rotate(-90 108.0 174.0)"/>
+  <circle cx="108.0" cy="174.0" r="56.0" fill="none" stroke="#EA6A7A" stroke-width="14" stroke-linecap="butt" stroke-dasharray="140.80 351.86" stroke-dashoffset="-187.10" transform="rotate(-90 108.0 174.0)"/>
+  <circle cx="108.0" cy="174.0" r="56.0" fill="none" stroke="#DEC27A" stroke-width="14" stroke-linecap="butt" stroke-dasharray="5.33 351.86" stroke-dashoffset="-330.49" transform="rotate(-90 108.0 174.0)"/>
+  <circle cx="108.0" cy="174.0" r="56.0" fill="none" stroke="#7E90E8" stroke-width="14" stroke-linecap="butt" stroke-dasharray="3.67 351.86" stroke-dashoffset="-338.42" transform="rotate(-90 108.0 174.0)"/>
+  <circle cx="108.0" cy="174.0" r="56.0" fill="none" stroke="#D98A5F" stroke-width="14" stroke-linecap="butt" stroke-dasharray="2.00 351.86" stroke-dashoffset="-344.68" transform="rotate(-90 108.0 174.0)"/>
+  <text x="108.0" y="170.0" text-anchor="middle" class="mono" font-size="17" font-weight="700" fill="#F2EDE2">2.41 MB</text>
+  <text x="108.0" y="188.0" text-anchor="middle" class="sans" font-size="10.5" fill="#8A8D8E">原创源码总量</text>
+
+  <!-- Language Legend -->
+  <g transform="translate(192, 114)">
+    <rect x="0" y="2" width="8" height="8" rx="2" fill="#35C2AA"/>
+    <text x="15" y="10" class="sans" font-size="12" font-weight="600" fill="#F2EDE2">Python</text>
+    <text x="172" y="10" text-anchor="end" class="mono" font-size="11" fill="#C5BEB0">53.2%</text>
+    <text x="234" y="10" text-anchor="end" class="mono" font-size="10.2" fill="#8A8D8E">1.28 MB</text>
+    <rect x="15" y="16" width="219" height="4" rx="2" fill="#1E2629"/>
+    <rect x="15" y="16" width="116.1" height="4" rx="2" fill="#35C2AA"/>
+  </g>
+  <g transform="translate(192, 143)">
+    <rect x="0" y="2" width="8" height="8" rx="2" fill="#EA6A7A"/>
+    <text x="15" y="10" class="sans" font-size="12" font-weight="600" fill="#F2EDE2">C#</text>
+    <text x="172" y="10" text-anchor="end" class="mono" font-size="11" fill="#C5BEB0">40.8%</text>
+    <text x="234" y="10" text-anchor="end" class="mono" font-size="10.2" fill="#8A8D8E">981.2 KB</text>
+    <rect x="15" y="16" width="219" height="4" rx="2" fill="#1E2629"/>
+    <rect x="15" y="16" width="89.0" height="4" rx="2" fill="#EA6A7A"/>
+  </g>
+  <g transform="translate(192, 172)">
+    <rect x="0" y="2" width="8" height="8" rx="2" fill="#DEC27A"/>
+    <text x="15" y="10" class="sans" font-size="12" font-weight="600" fill="#F2EDE2">HLSL</text>
+    <text x="172" y="10" text-anchor="end" class="mono" font-size="11" fill="#C5BEB0">2.3%</text>
+    <text x="234" y="10" text-anchor="end" class="mono" font-size="10.2" fill="#8A8D8E">54.2 KB</text>
+    <rect x="15" y="16" width="219" height="4" rx="2" fill="#1E2629"/>
+    <rect x="15" y="16" width="12.5" height="4" rx="2" fill="#DEC27A"/>
+  </g>
+  <g transform="translate(192, 201)">
+    <rect x="0" y="2" width="8" height="8" rx="2" fill="#7E90E8"/>
+    <text x="15" y="10" class="sans" font-size="12" font-weight="600" fill="#F2EDE2">JavaScript</text>
+    <text x="172" y="10" text-anchor="end" class="mono" font-size="11" fill="#C5BEB0">1.8%</text>
+    <text x="234" y="10" text-anchor="end" class="mono" font-size="10.2" fill="#8A8D8E">42.9 KB</text>
+    <rect x="15" y="16" width="219" height="4" rx="2" fill="#1E2629"/>
+    <rect x="15" y="16" width="12.5" height="4" rx="2" fill="#7E90E8"/>
+  </g>
+  <g transform="translate(192, 230)">
+    <rect x="0" y="2" width="8" height="8" rx="2" fill="#D98A5F"/>
+    <text x="15" y="10" class="sans" font-size="12" font-weight="600" fill="#F2EDE2">CSS</text>
+    <text x="172" y="10" text-anchor="end" class="mono" font-size="11" fill="#C5BEB0">1.0%</text>
+    <text x="234" y="10" text-anchor="end" class="mono" font-size="10.2" fill="#8A8D8E">25.1 KB</text>
+    <rect x="15" y="16" width="219" height="4" rx="2" fill="#1E2629"/>
+    <rect x="15" y="16" width="12.5" height="4" rx="2" fill="#D98A5F"/>
+  </g>
+
+  <!-- RIGHT COLUMN: 2x2 Real Telemetry Metric Tiles -->
+  <text x="476" y="82" class="mono" font-size="10.8" font-weight="700" fill="#35C2AA" letter-spacing="1.1">REPOSITORY TELEMETRY // 真实开源指标</text>
+
+  <!-- Tile 1: Annual Contributions -->
+  <g transform="translate(476, 98)">
+    <rect x="0" y="0" width="190" height="72" rx="11" fill="#11171A" stroke="#DEC27A" stroke-opacity="0.18"/>
+    <text x="14" y="23" class="sans" font-size="11.5" fill="#8A8D8E">近一年总贡献</text>
+    <text x="14" y="54" class="mono" font-size="24" font-weight="700" fill="#F2EDE2">56</text>
+    <text x="176" y="52" text-anchor="end" class="mono" font-size="10.5" fill="#35C2AA">30d +48</text>
+  </g>
+
+  <!-- Tile 2: Original vs Public Repos -->
+  <g transform="translate(678, 98)">
+    <rect x="0" y="0" width="190" height="72" rx="11" fill="#11171A" stroke="#DEC27A" stroke-opacity="0.18"/>
+    <text x="14" y="23" class="sans" font-size="11.5" fill="#8A8D8E">原创公开仓库</text>
+    <text x="14" y="54" class="mono" font-size="24" font-weight="700" fill="#F2EDE2">7</text>
+    <text x="176" y="52" text-anchor="end" class="mono" font-size="10.5" fill="#F3DC9B">总计 13 仓</text>
+  </g>
+
+  <!-- Tile 3: Annual Commits & Active Days -->
+  <g transform="translate(476, 180)">
+    <rect x="0" y="0" width="190" height="72" rx="11" fill="#11171A" stroke="#DEC27A" stroke-opacity="0.18"/>
+    <text x="14" y="23" class="sans" font-size="11.5" fill="#8A8D8E">近一年代码提交</text>
+    <text x="14" y="54" class="mono" font-size="24" font-weight="700" fill="#F2EDE2">43</text>
+    <text x="176" y="52" text-anchor="end" class="mono" font-size="10.5" fill="#EA6A7A">活跃 16 天</text>
+  </g>
+
+  <!-- Tile 4: Latest Active Code Repo -->
+  <g transform="translate(678, 180)">
+    <rect x="0" y="0" width="190" height="72" rx="11" fill="#11171A" stroke="#DEC27A" stroke-opacity="0.18"/>
+    <text x="14" y="23" class="sans" font-size="11.5" fill="#8A8D8E">最近代码更新</text>
+    <text x="14" y="45" class="mono" font-size="13.5" font-weight="700" fill="#35C2AA">amiya-cursor</text>
+    <text x="14" y="62" class="mono" font-size="10.5" fill="#8A8D8E">PUSHED · 2026-12-30</text>
+  </g>
+
+  <!-- Footer Metadata -->
+  <text x="868" y="272" text-anchor="end" class="mono" font-size="9.8" fill="#8A8D8E">JOINED 2025-03-13 · 660 DAYS ON GITHUB · 7 LANGUAGES</text>
+</svg>
